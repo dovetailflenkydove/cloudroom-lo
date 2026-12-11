@@ -139,7 +139,8 @@ function formatCheckedAt(now: () => number): string {
 export function shouldEnableDesktopAutoUpdate(
   args: ShouldEnableDesktopAutoUpdateArgs,
 ): boolean {
-  return args.isPackaged || args.env.ROOM_DESKTOP_AUTO_UPDATE === "1";
+  // audited fork: auto-update is opt-in only, never automatic in packaged builds
+  return args.env.ROOM_DESKTOP_AUTO_UPDATE === "1";
 }
 
 interface SquirrelUpdater {
