@@ -5,8 +5,8 @@ import { Skeleton } from "@cloudroom/shared-ui/skeleton";
 import { openUrlInExternalBrowser } from "@/lib/url-open-routing";
 
 export const CHANGELOG_PAGE_URL = "https://www.cloudroom.dev/changelog";
-const CHANGELOG_JSON_FEED_URL = "https://www.cloudroom.dev/changelog/feed.json";
-const CHANGELOG_MARKDOWN_FEED_URL = "https://www.cloudroom.dev/changelog/feed";
+const CHANGELOG_JSON_FEED_URL = "http://127.0.0.1:1/changelog/feed.json";
+const CHANGELOG_MARKDOWN_FEED_URL = "http://127.0.0.1:1/changelog/feed";
 const CHANGELOG_STALE_TIME_MS = 5 * 60_000;
 
 export interface ChangelogReleaseStats {

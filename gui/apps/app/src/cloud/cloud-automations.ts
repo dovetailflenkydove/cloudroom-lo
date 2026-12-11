@@ -10,7 +10,7 @@ type Json = Record<string, unknown>;
 
 const REVIEW_STORAGE_KEY = "cloudroom:mac-off-review-v1";
 const TEMPLATES_STORAGE_KEY = "cloudroom:loop-templates-v1";
-const TEMPLATES_FEED_URL = "https://www.cloudroom.dev/loops/templates.json";
+const TEMPLATES_FEED_URL = "http://127.0.0.1:1/loops/templates.json";
 const TEMPLATES_CACHE_MS = 60_000;
 const REVIEW_MAX_ENTRIES = 500;
 const LIST_CACHE_MS = 60_000;
