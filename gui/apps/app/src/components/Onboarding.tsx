@@ -108,7 +108,7 @@ export function Onboarding() {
   const projects = useSidebarNavigation().data?.projects;
   const account = useCloudroomAccount();
   // No account and no Core of their own. Setup never locks: the app works without sign-in (ADR 20261116-210853).
-  const signedOut = account.isSuccess && !account.data.account && !account.data.selfHosted;
+  const signedOut = (account.isSuccess && !account.data.account && !account.data.selfHosted) || account.isError;
   // Only the desktop app opens setup by itself: "skipped" is saved per browser, so phones and other browsers would see it again.
   const firstRun = !dismissed && getRoomDesktopInfo() !== null && projects !== undefined && projects.length === 0;
   // Stay open once shown: adding a folder or importing chats creates projects, which would otherwise end the first run mid-step.
