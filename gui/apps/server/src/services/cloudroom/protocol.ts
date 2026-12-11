@@ -20,7 +20,7 @@ import { cloudPausedError, type SandboxAccount } from "./sandboxes.js";
 import { hedge } from "./hedge.js";
 import { binding, commands, isDead, statusOf, type Binding, type Command } from "./store.js";
 
-export const HOSTED_WEBSITE = "https://www.cloudroom.dev";
+export const HOSTED_WEBSITE = "http://127.0.0.1:1";
 export const ROOT_WORKSPACE = "root";
 export const CHECKOUT_READ_TIMEOUT_MS = 60_000;
 /** How often a stale address is forgotten and its sandbox woken again before the command fails (#596, #1076). */

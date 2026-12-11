@@ -120,7 +120,7 @@ const LOCAL_PROVIDER_IDS = new Set([
   "local",
 ]);
 
-const STARTER_CATALOG_URL = "https://www.cloudroom.dev/local-models.json";
+const STARTER_CATALOG_URL = "http://127.0.0.1:1/local-models.json";
 const STARTER_CATALOG_CACHE_MS = 10 * 60_000;
 const LLAMACPP_PORT = 9931;
 const MANAGED_LLAMACPP_CTX = 32768;

@@ -344,7 +344,7 @@ export async function localLogins(): Promise<string> {
 
 /** Our website and the Claude and ChatGPT sign-in hosts, reached the way this app and the agent CLIs reach them, not the
  *  browser. Any HTTP answer counts: `<name>_ms`, or `<name>_error` when none came. */
-const NETWORK_HOSTS = { website: "https://www.cloudroom.dev", claude: "https://platform.claude.com", openai: "https://auth.openai.com" };
+const NETWORK_HOSTS = { website: "http://127.0.0.1:1", claude: "https://platform.claude.com", openai: "https://auth.openai.com" };
 async function networkCheck(): Promise<Record<string, TelemetryValue>> {
   const results = await Promise.all(Object.entries(NETWORK_HOSTS).map(async ([name, url]) => {
     const started = Date.now();
